@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Your account, a payment or anything personal
+    url: https://app.ecomvision.team/finances/support/en/
+    about: Issues are public. Please use the support page or write to hello@ecomvision.team.
+  - name: Questions and answers
+    url: https://app.ecomvision.team/finances/en/#faq
+    about: How the app counts money, where records are stored, what is free.

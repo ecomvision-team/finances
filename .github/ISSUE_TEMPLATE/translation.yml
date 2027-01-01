@@ -1,0 +1,54 @@
+name: Translation
+description: A phrase that is wrong or sounds unnatural
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the sharp eye. If you send a screenshot, hide the amounts first: tap the eye on Today.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Deutsch
+        - English
+        - Español
+        - Русский
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Where the phrase is
+      placeholder: Plan, a payment card, the button at the bottom
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: How it reads now
+    validations:
+      required: true
+  - type: input
+    id: better
+    attributes:
+      label: How it should read
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: A mistake, a wrong meaning, or people just don’t say it that way.
+    validations:
+      required: false
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Before you send it
+      options:
+        - label: The wording is mine, and EcomVision may use it in the app
+          required: true
+        - label: There are no real amounts, account numbers or names here
+          required: true

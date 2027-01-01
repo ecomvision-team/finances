@@ -1,0 +1,60 @@
+name: Bug
+description: Something doesn’t work or shows the wrong thing
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please leave out bank statements, real amounts, account numbers and access codes. In the app, the eye on Today hides every amount before you take a screenshot.
+
+        English and Russian are both fine. Можно по-русски.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where it happens
+      options:
+        - iPhone
+        - iPad
+        - Mac
+        - Web version
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: At the bottom of Settings. For the web version, name the browser.
+      placeholder: 2.0.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System version
+      placeholder: iOS 26.1, iPhone 16
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected to see instead. Made-up amounts are fine.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to repeat it
+      placeholder: |
+        1. Open Plan
+        2. Tap …
+        3. …
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send it
+      options:
+        - label: There are no bank statements, real amounts, account numbers or names here
+          required: true
